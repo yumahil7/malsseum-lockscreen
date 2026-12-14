@@ -1,15 +1,15 @@
 // 말씀 잠금화면 PWA service worker (generated at build time by scripts/make-sw.mjs)
-const CACHE = "malsseum-lock-da149e3c7dbc";
+const CACHE = "malsseum-lock-cbc1ab0ed750";
 const PRECACHE = [
   "./",
-  "./assets/index-DHICBFv6.js",
-  "./assets/index-NuwCjkOm.css",
+  "./assets/index-B3TWQ7Jw.js",
+  "./assets/index-Bz_27p08.css",
   "./assets/malsseum-serif-Bk_3JJg3.woff2",
-  "./assets/web-0OuyOSqR.js",
-  "./assets/web-BLlN8mxR.js",
-  "./assets/web-D3QgkHdG.js",
-  "./assets/web-D8PEfkZb.js",
-  "./assets/web-DlBVFNPh.js",
+  "./assets/web-BIC4rYev.js",
+  "./assets/web-BXcYc2r5.js",
+  "./assets/web-CEGybB31.js",
+  "./assets/web-DP1EyUu9.js",
+  "./assets/web-DgeFc2BI.js",
   "./bg/disciples-thumb.jpg",
   "./bg/disciples.jpg",
   "./bg/jesus-thumb.jpg",
